@@ -1,0 +1,2 @@
+This folder is used to create different branches in a GIT repository SampleBranchingRepo on sandeep.git1987@gmail.com git user.
+Using this Repo, we are going to setup different stagings like Dev, Main, Release and Hotfix branches 
